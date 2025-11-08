@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.local
+
+# Output files
+output/
+screenshots/
+logs/
+*.log
+
+# Anki files
+*.apkg
+collection.media/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+test-results/
+playwright-report/
+coverage/
+
+# Temporary files
+temp/
+tmp/
+*.tmp

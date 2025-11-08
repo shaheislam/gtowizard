@@ -1,0 +1,35 @@
+{
+  "name": "gto-wizard-anki",
+  "version": "1.0.0",
+  "description": "Automated GTO Wizard to Anki flashcard generator",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "capture": "node src/index.js",
+    "capture:preflop": "node src/index.js --mode preflop",
+    "capture:postflop": "node src/index.js --mode postflop",
+    "test": "node src/test.js",
+    "setup": "node scripts/setup.js"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.48.0",
+    "playwright": "^1.48.0",
+    "dotenv": "^16.4.5",
+    "sharp": "^0.33.5",
+    "axios": "^1.7.7",
+    "winston": "^3.15.0",
+    "commander": "^12.1.0",
+    "inquirer": "^10.2.2",
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "eslint": "^9.14.0",
+    "prettier": "^3.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "UNLICENSED"
+}

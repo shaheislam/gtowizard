@@ -1,0 +1,15 @@
+{
+  "enabledMcpjsonServers": [
+    "browser-tools",
+    "sequential-thinking",
+    "github",
+    "memory",
+    "git",
+    "fetch",
+    "duckduckgo",
+    "playwright",
+    "steampipe",
+    "context7"
+  ],
+  "enableAllProjectMcpServers": true
+}
